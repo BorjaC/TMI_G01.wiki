@@ -3,7 +3,6 @@
 ## Motivación. (Borrar -> ¿Por qué?)
 
 Crear una nueva forma de intercambio de información fiable...
-* a
 
 ## Descripción. (Borrar -> ¿Que pretendemos hacer?)
 
