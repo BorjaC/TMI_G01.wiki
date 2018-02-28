@@ -1,11 +1,14 @@
 # Esteganografia.
 
-## Motivación. (Borrar -> ¿Por qué?)
+Grupo 1.
 
-Crear una nueva forma de intercambio de información fiable...
+Javier Castro.
+Borja Colmenarejo.
+Santiago Duque.
+Alfonso Serrano.
 
-## Descripción. (Borrar -> ¿Que pretendemos hacer?)
+## Motivación.
 
-Crear una herramienta de esteganografia...
+## Descripción.
 
-## Referencias (Pegar aquí los links que se usen, y si se usan libros también).
+## Referencias.
