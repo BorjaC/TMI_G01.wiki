@@ -36,7 +36,8 @@ En segundo lugar desarrollaremos una herramienta para analizar ruido en imágene
 
 Este análisis nos dará un punto más de seguridad al realizar la incrustación del mensaje evitando modificar la imagen demasiado, y en caso de detectarse cambios en la imagen son fácilmente atribuibles a la compresión del medio.
 
-La siguiente imagen refleja el proceso de aplicar la técnica de estenografía para insertar texto en un objeto utilizando una función, su envío por medio de un canal inseguro a un receptor, y la posterior recuperación del mensaje original a partir de una función inversa.
+![](https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen1.png)
+
 En la última parte se implementará un bot para telegram, que será el encargado de realizar las funciones de insertar y extraer texto de las imágenes. Para ello, nada más empezar, el usuario elegirá su semilla, imagen y texto donde se creará el mensaje oculto que se quiere transmitir. La imagen con el contenido oculto será creada en el bot y devuelta al usuario que la solicitó. El usuario se encargará de enviar la imagen a sus contactos, y serán los receptores del mensaje los encargados de enviar la imagen junto con la semilla al bot para obtener el mensaje oculto en la imagen.
 
 ## Referencias.
