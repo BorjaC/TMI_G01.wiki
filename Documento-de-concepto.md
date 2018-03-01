@@ -6,7 +6,6 @@
   <a>Borja Colmenarejo</a> |
   <a>Santiago Duque</a> |
   <a>Alfonso Serrano</a>
-  <br><br>
 </p>
 
 ## Motivación.
