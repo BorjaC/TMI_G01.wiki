@@ -1,14 +1,13 @@
 # Esteganografía.
 
-Grupo 1.
-
-Javier Castro.
-
-Borja Colmenarejo.
-
-Santiago Duque.
-
-Alfonso Serrano.
+<p align="center">
+  <b>Grupo 1</b><br>
+  <a>Javier Castro</a> |
+  <a>Borja Colmenarejo</a> |
+  <a>Santiago Duque</a> |
+  <a>Alfonso Serrano</a>
+  <br><br>
+</p>
 
 ## Motivación.
 
