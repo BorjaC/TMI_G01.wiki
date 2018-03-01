@@ -29,8 +29,10 @@ Para intentar solucionar la fuga de información hacia los proveedores se quiere
 El proyecto consta de una aplicación con tres partes bien diferenciadas que proveen ese canal seguro que se intenta conseguir. 
 
 Primero, crearemos un protocolo de intercambio de información usando la técnica conocida como esteganografía, en la cual se ocultan mensajes dentro de imágenes y de esta forma establecer un canal encubierto de comunicación, de modo que el propio acto de la comunicación pase inadvertido para observadores que tienen acceso a ese canal.
-
-<img src="https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen2.png"  width="266" height="252" align="center"/>
+<p align="center">
+  <img src="https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen2.png"  
+  width="266" height="252"/>
+</p>
 
 En segundo lugar desarrollaremos una herramienta para analizar ruido en imágenes y detectar mensajes ocultos. 
 
