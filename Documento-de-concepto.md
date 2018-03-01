@@ -30,13 +30,14 @@ El proyecto consta de una aplicación con tres partes bien diferenciadas que pro
 
 Primero, crearemos un protocolo de intercambio de información usando la técnica conocida como esteganografía, en la cual se ocultan mensajes dentro de imágenes y de esta forma establecer un canal encubierto de comunicación, de modo que el propio acto de la comunicación pase inadvertido para observadores que tienen acceso a ese canal.
 
-![](https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen1.png)
+![](https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen2.png)
+{:height="666px" width="652px"}
 
 En segundo lugar desarrollaremos una herramienta para analizar ruido en imágenes y detectar mensajes ocultos. 
 
 Este análisis nos dará un punto más de seguridad al realizar la incrustación del mensaje evitando modificar la imagen demasiado, y en caso de detectarse cambios en la imagen son fácilmente atribuibles a la compresión del medio.
 
-![](https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen2.png)
+![](https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen1.png)
 
 En la última parte se implementará un bot para telegram, que será el encargado de realizar las funciones de insertar y extraer texto de las imágenes. Para ello, nada más empezar, el usuario elegirá su semilla, imagen y texto donde se creará el mensaje oculto que se quiere transmitir. La imagen con el contenido oculto será creada en el bot y devuelta al usuario que la solicitó. El usuario se encargará de enviar la imagen a sus contactos, y serán los receptores del mensaje los encargados de enviar la imagen junto con la semilla al bot para obtener el mensaje oculto en la imagen.
 
