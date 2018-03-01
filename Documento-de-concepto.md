@@ -1,4 +1,4 @@
-# Esteganografia.
+# Esteganografía.
 
 Grupo 1.
 
@@ -29,6 +29,7 @@ Para intentar solucionar la fuga de información hacia los proveedores se quiere
 El proyecto consta de una aplicación con tres partes bien diferenciadas que proveen ese canal seguro que se intenta conseguir. 
 
 Primero, crearemos un protocolo de intercambio de información usando la técnica conocida como esteganografía, en la cual se ocultan mensajes dentro de imágenes y de esta forma establecer un canal encubierto de comunicación, de modo que el propio acto de la comunicación pase inadvertido para observadores que tienen acceso a ese canal.
+
 <p align="center">
   <img src="https://github.com/BorjaC/TMI_G01/blob/master/docus/images_wiki/documento_de_concepto/Imagen2.png"  
   width="266" height="252"/>
@@ -42,4 +43,19 @@ Este análisis nos dará un punto más de seguridad al realizar la incrustación
 
 En la última parte se implementará un bot para telegram, que será el encargado de realizar las funciones de insertar y extraer texto de las imágenes. Para ello, nada más empezar, el usuario elegirá su semilla, imagen y texto donde se creará el mensaje oculto que se quiere transmitir. La imagen con el contenido oculto será creada en el bot y devuelta al usuario que la solicitó. El usuario se encargará de enviar la imagen a sus contactos, y serán los receptores del mensaje los encargados de enviar la imagen junto con la semilla al bot para obtener el mensaje oculto en la imagen.
 
+## Riesgos
+
+Las imágenes o el texto que forman parte del proceso de esteganografía no deberían ser demasiado pesadas, ya que en este caso el proceso podría ser demasiado largo o bien no funcionar si Telegram no lo admite.
+
+Respecto a Telegram, se pueden presentar los siguientes riesgos:
+-	No disponibilidad de la aplicación (aplicación no operativa, red no disponible, cancelación del servicio,...), en este caso el proceso no funcionará.
+-	Manipulación de Telegram de los archivos enviados (compresión de imágenes, cambio de formato,..). 
+-	Fallo en la comunicación al subir la imagen, En este caso se deberá reintentar el proceso.
+-	Error al completar el proceso de esteganografía, por ejemplo, no incrustación de la imagen o texto de forma completa. En este caso se establecerá un umbral de ruido a partir del cuál ya consideraremos una imagen como manipulada.
+
 ## Referencias.
+
+* https://www.xataka.com/historia-tecnologica/cuando-una-imagen-oculta-mas-informacion-de-lo-que-parece-que-es-y-como-funciona-la-esteganografia
+* https://es.wikipedia.org/wiki/Historias_(Her%C3%B3doto)
+* http://kuboosoft.blogspot.com.es/2012/07/oculta-lo-que-quieras-en-cualquier.html
+* https://www.pabloyglesias.com/mundohacker-esteganografia/
