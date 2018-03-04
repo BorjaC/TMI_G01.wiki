@@ -44,8 +44,8 @@ En la última parte se implementará un bot para telegram, que será el encargad
 ## Riesgos
 
 Respecto al proceso de esteganografía:
--	Las imágenes o el texto que forman parte del proceso de esteganografía no deberían ser demasiado pesadas, ya que en este caso el proceso podría ser demasiado largo o bien no funcionar si Telegram no lo admite.
--	Error al completar el proceso de esteganografía, por ejemplo, no incrustación de la imagen o texto de forma completa. En este caso se establecerá un umbral de ruido a partir del cuál ya consideraremos una imagen como manipulada.
+-	Las imágenes demasiado pesadas, ya que en este caso el proceso podría ser demasiado largo o bien no funcionar si Telegram no lo admite.
+-	Texto demasiado largo pudiendo superar el umbral de ruido a partir del cuál ya consideraremos una imagen como manipulada.
 
 Respecto a Telegram, se pueden presentar los siguientes riesgos:
 -	No disponibilidad de la aplicación (aplicación no operativa, red no disponible, cancelación del servicio,...), en este caso el proceso no funcionará.
