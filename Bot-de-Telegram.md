@@ -16,10 +16,10 @@ La creación del bot de telegram la realizamos en un proyecto Maven de Eclipse. 
 En el proyecto Maven crearemos una clase que herede de TelegramLongPollingBot (_extends TelegramLongPollingBot_), esta clase será la que se deberá instanciar desde el main de nuestro proyecto. Esta clase tendrá tres métodos:
 
 * getBotUsername()
-El _return _ deberá ser el nombre que le hubiéramos dado a nuestro bot (al crearlo con BotFather).
+El _return_ deberá ser el nombre que le hubiéramos dado a nuestro bot (al crearlo con BotFather).
 
 * getBotToken()
-El _return _ deberá ser el token que nos hubiera asignado el BotFather al crear nuestro bot.
+El _return_ deberá ser el token que nos hubiera asignado el BotFather al crear nuestro bot.
 
 * onUpdateReceived()..........................................
 
