@@ -21,7 +21,7 @@ El _return _ deberá ser el nombre que le hubiéramos dado a nuestro bot (al cre
 * getBotToken()
 El _return _ deberá ser el token que nos hubiera asignado el BotFather al crear nuestro bot.
 
-* onUpdateReceived()
+* onUpdateReceived()..........................................
 
 
 
