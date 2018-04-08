@@ -9,7 +9,7 @@ Antes de explicar el algoritmo de esteganografía, es necesario entender los sig
 Proviene de las siglas en ingles Red, Green y Blue (rojo, verde y azul). Es la composición de color por medio de la adición de los tres colores primarios colores. La representación de cada componente de color permite la oscilación entre 0-255. Cada una de las componentes es representada con 8 bits, es decir, para representar el color con una intensidad más clara se usaría 11111111 en notación binaria y 00000000 para una tonalidad más oscura. Con esas tres componentes una forma muy normal de representar los colores es agrupar en hexadecimal.
 
 ### Pixel: 
-Es la unidad mínima de color que forma una imagen, emplea el modelo de color RGB. Como serían 8 bits por cada componente la forma común de agruparlo es en hexadecimal, donde la componentes están ordenadas en rojo, verde y azul.  Así, por ejemplo, el color negro sería 0x000000, el negro 0xFFFFFF, el rojo 0xFF0000 , el verde 0x00FF00 y el azul 0x0000FF.
+Es la unidad mínima de color que forma una imagen, emplea el modelo de color RGB. Como serían 8 bits por cada componente la forma común de agruparlo es en hexadecimal, donde la componentes están ordenadas en rojo, verde y azul.  Así, por ejemplo, el color negro sería 0x000000, el blanco 0xFFFFFF, el rojo 0xFF0000 , el verde 0x00FF00 y el azul 0x0000FF.
  
 ### Código ASCII: 
 Por sus siglas American Standard Code for Information Interchange o Código Estándar Estadounidense para el Intercambio de Información en español, es un código de caracteres basado en el alfabeto latino que utiliza 7 bits para representar los caracteres. ASCII fue publicado como estándar por primera vez en 1967 y fue actualizado por última vez en 1986. En la actualidad define códigos para 32 caracteres no imprimibles, de los cuales la mayoría son caracteres de control que tienen efecto sobre cómo se procesa el texto, más otros 95 caracteres imprimibles que les siguen en la numeración (empezando por el carácter espacio).
@@ -31,15 +31,13 @@ Luego, la misión del algoritmo es ir cogiendo bit a bit del texto a ocultar e i
 
 ## Semilla
 
-El algoritmo anterior no indica que pixel se van a modificar, normalmente se suele hacer de una forma secuencial empezando en el primer pixel. Esto permitiría a un tercero poder conocer el texto de la imagen realizando el camino inverso. Como no queremos que esto pase, además, añadiendo un sistema más de seguridad a nuestra herramienta, hemos decidido que los pixeles que se van a modificar van estar distribuidos pseudoaleatoriamente. 
+El algoritmo anterior no indica que pixel se van a modificar, normalmente se suele hacer de una forma secuencial empezando en el primer pixel. Esto permitiría a un tercero poder conocer el texto de la imagen realizando el camino inverso. Para evitar esto y añadiendo un sistema más de seguridad a nuestra herramienta, los pixeles que se van a modificar van estar distribuidos pseudoaleatoriamente. 
 
-Con esta decisión se nos presenta un problema las posiciones no pueden ser aleatorias íntegramente porque no podríamos realizar el camino inverso,  a partir de una imagen obtener el texto oculto. 
+Se nos presenta el problema de que las posiciones no pueden ser aleatorias íntegramente porque no podríamos realizar el camino inverso, a partir de una imagen obtener el texto oculto. 
 
 Con esta premisa y conociendo que hay una técnica que ya explota esta circunstancia como son las funciones hash hemos creado una forma pseudoaleatoria de obtener que pixel vamos a editar sin que un tercero pueda hacer reversible el algoritmo sin conocer el secreto.
 
-### Como funciona
-
-Vamos a partir desde una semilla que para nosotros esta formada por una cadena de 512 bits que la generamos usando métodos random de Java. Esta semilla que utilizamos en hexadecimal, vamos a ir partiendola en cachos de tantos bits como tamaño máximo menos uno tenga el cuadrado de la imagen donde vamos a introducir el texto. Así, para un cuadrado de 2048 x 2048 partiremos en 11 bits. Estos 11 bits serán la primera coordenada de la X del pixel a editar , la Y serán los siguientes 11 bits. Así, hasta que no podamos partir más esa semilla, en ese momento usando la función hash sha512 generaremos otra semilla a partir de la anterior, hasta que tengamos todas las posiciones que necesitamos para ocultar el mensaje. En caso, de que generemos la misma coordenada desechamos ese pixel y generemos otro.
+Partiendo desde una semilla que para nosotros esta formada por una cadena de 512 bits que la generamos usando métodos random de Java. Esta semilla que utilizamos en hexadecimal, vamos a ir partiendola en trozos de tantos bits como tamaño máximo menos uno tenga el cuadrado de la imagen donde vamos a introducir el texto. Así, para un cuadrado de 2048 x 2048 partiremos en 11 bits. Estos 11 bits serán la primera coordenada de la X del pixel a editar , la Y serán los siguientes 11 bits. Así, hasta que no podamos partir más esa semilla, en ese momento usando la función hash sha512 generaremos otra semilla a partir de la anterior, hasta que tengamos todas las posiciones que necesitamos para ocultar el mensaje. En caso, de que generemos la misma coordenada desechamos ese pixel y generemos otro.
 
 Además, para dificultar la que en un futuro, sea por descubrir alguna propiedad de la función hash o porque se mejore la tecnología, si se pudiese revertir la funciona hash hemos ordenado los pixel para que no se sepa que semilla genero esa posición.
 
