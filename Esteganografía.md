@@ -39,3 +39,7 @@ Con esta premisa y conociendo que hay una técnica que ya explota esta circunsta
 
 ### Como funciona
 
+Vamos a partir desde una semilla que para nosotros esta formada por una cadena de 512 bits que la generamos usando métodos random de Java. Esta semilla que utilizamos en hexadecimal, vamos a ir partiendola en cachos de tantos bits como tamaño máximo menos uno tenga el cuadrado de la imagen donde vamos a introducir el texto. Así, para un cuadrado de 2048 x 2048 partiremos en 11 bits. Estos 11 bits serán la primera coordenada de la X del pixel a editar , la Y serán los siguientes 11 bits. Así, hasta que no podamos partir más esa semilla, en ese momento usando la función hash sha512 generaremos otra semilla a partir de la anterior, hasta que tengamos todas las posiciones que necesitamos para ocultar el mensaje. En caso, de que generemos la misma coordenada desechamos ese pixel y generemos otro.
+
+Además, para dificultar la que en un futuro, sea por descubrir alguna propiedad de la función hash o porque se mejore la tecnología, si se pudiese revertir la funciona hash hemos ordenado los pixel para que no se sepa que semilla genero esa posición.
+
