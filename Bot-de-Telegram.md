@@ -21,7 +21,8 @@ El _return_ deberá ser el nombre que le hubiéramos dado a nuestro bot (al crea
 * getBotToken()
 El _return_ deberá ser el token que nos hubiera asignado el BotFather al crear nuestro bot.
 
-* onUpdateReceived()..........................................
+* onUpdateReceived(), es el evento que se produce al enviar un texto o una imagen desde la aplicación de Telegram.
+Aquí implementamos toda la funcionalidad relacionada con la comunicación entre el usuario y el sistema, incluyendo el proceso de esteganografía.
 
 
 
