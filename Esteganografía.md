@@ -21,16 +21,21 @@ Como en nuestro caso, usamos un lenguaje en el que existen estos caracteres dist
 
 ## Algoritmo
 
-Lo primero que necesita el algoritmo es una imagen que cargada en un objeto Java denominado ,con el podemos acceder fácilmente a las componentes de color de cada pixel.
+Lo primero que necesita el algoritmo es una imagen que cargada en un objeto Java denominado ImageRgb ,con el podemos acceder fácilmente a las componentes de color de cada pixel y en segunda instancia un texto que ocultar dentro de la imagen.
 
-Una vez que tenemos la imagen en ese objeto, hemos obtado por el método de estaganografia llamado **Método LSB** (Least Significant Bit) donde se reemplaza algunos de los bits menos significativos de un píxel de la imagen huésped con bits provenientes de la descodificacion en bits mediante ASCII extendido del texto a ocultar. La cantidad de bits a modificar en la imagen huésped depende de la imperceptibilidad y capacidad de ocultamiento deseados. A mayor cantidad de bits modificados, menor será la imperceptibilidad, pero mayor será la capacidad de ocultamiento.
+Una vez que tenemos la imagen en ese objeto, hemos optado por el método de estaganografia llamado **Método LSB** (Least Significant Bit) donde se reemplaza algunos de los bits menos significativos de un píxel de la imagen huésped con bits provenientes de la descodificación en bits mediante ASCII extendido del texto a ocultar. La cantidad de bits a modificar en la imagen huésped depende de la imperceptibilidad y capacidad de ocultamiento deseados. A mayor cantidad de bits modificados, menor será la imperceptibilidad, pero mayor será la capacidad de ocultamiento.
 Convencionalmente, los esquemas basados en LSB son reversibles, es decir que la imagen recuperada es exactamente igual a la imagen secreta original.
 
-Luego la misión del algoritmo es ir cogiendo bit a bit del texto a ocultar e ir modificando el bit menos significativo de una componente de color.
-
-
+Luego, la misión del algoritmo es ir cogiendo bit a bit del texto a ocultar e ir modificando el bit menos significativo de una componente de color de la imagen para esconder el mensaje dentro de la misma.
 
 
 ## Semilla
 
+El algoritmo anterior no indica que pixel se van a modificar, normalmente se suele hacer de una forma secuencial empezando en el primer pixel. Esto permitiría a un tercero poder conocer el texto de la imagen realizando el camino inverso. Como no queremos que esto pase, además, añadiendo un sistema más de seguridad a nuestra herramienta, hemos decidido que los pixeles que se van a modificar van estar distribuidos pseudoaleatoriamente. 
+
+Con esta decisión se nos presenta un problema las posiciones no pueden ser aleatorias íntegramente porque no podríamos realizar el camino inverso,  a partir de una imagen obtener el texto oculto. 
+
+Con esta premisa y conociendo que hay una técnica que ya explota esta circunstancia como son las funciones hash hemos creado una forma pseudoaleatoria de obtener que pixel vamos a editar sin que un tercero pueda hacer reversible el algoritmo sin conocer el secreto.
+
+### Como funciona
 
