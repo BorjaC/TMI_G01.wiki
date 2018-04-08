@@ -7,9 +7,18 @@ Antes de explicar el algoritmo de esteganografía, es necesario entender los sig
 * Modelo de color RGB: de las siglas en ingles Red, Green y Blue (rojo, verde y azul). Es la composición de color por medio de la adición de los tres colores primarios colores. (TODO) La representación de cada componente de color permite la oscilación entre 0-255. Cada una de las componentes es representada con 8 bits, es decir, para representar el color con una intensidad más clara se usaría 11111111 en notación binaria y 00000000 para una tonalidad más oscura. Con esas tres componentes una forma muy normal de representar los colores es agrupar en hexadecimal.
 * Pixel: es la unidad mínima de color que forma una imagen, emplea el modelo de color RGB. Como serían 8 bits por cada componente la forma común de agruparlo es en hexadecimal, donde la componentes están ordenadas en rojo, verde y azul.  Así, por ejemplo, el color negro sería 0x000000, el negro 0xFFFFFF, el rojo 0xFF0000 , el verde 0x00FF00 y el azul 0x0000FF.
  
-* Código ASCII (...)
+* Código ASCII: por sus siglas American Standard Code for Information Interchange o Código Estándar Estadounidense para el Intercambio de Información en español, es un código de caracteres basado en el alfabeto latino que utiliza 7 bits para representar los caracteres. ASCII fue publicado como estándar por primera vez en 1967 y fue actualizado por última vez en 1986. En la actualidad define códigos para 32 caracteres no imprimibles, de los cuales la mayoría son caracteres de control que tienen efecto sobre cómo se procesa el texto, más otros 95 caracteres imprimibles que les siguen en la numeración (empezando por el carácter espacio).
+
+A medida que la tecnología informática se difundió a lo largo del mundo, se desarrollaron diferentes estándares y las empresas desarrollaron muchas variaciones del código ASCII para facilitar la escritura de lenguas diferentes al inglés que usaran alfabetos latinos. Se pueden encontrar algunas de esas variaciones clasificadas como "ASCII Extendido", aunque en ocasiones el término se aplica erróneamente para cubrir todas las variantes, incluso las que no preservan el conjunto de códigos de caracteres original ASCII de siete bits.
+
+Como en nuestro caso, usamos un lenguaje en el que existen estos caracteres distintos, vamos a usar el ASCII Extendido.  Usa un juego de caracteres de 8 bits, en el cual los códigos 32 a 126 (0x20 a 0x7E) coinciden con los caracteres imprimibles de ASCII, así como los caracteres comúnmente llamados "de espacio", estos son los códigos de control de 8 a 13 (0x08 a 0x0D), ambos inclusive y que nos permite codificar caracteres que aparecen en nuestro lenguaje.
+
 
 ## Algoritmo
+
+
+
+
 
 ## Semilla
 
