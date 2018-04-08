@@ -21,6 +21,12 @@ Como en nuestro caso, usamos un lenguaje en el que existen estos caracteres dist
 
 ## Algoritmo
 
+Lo primero que necesita el algoritmo es una imagen que cargada en un objeto Java denominado ,con el podemos acceder fácilmente a las componentes de color de cada pixel.
+
+Una vez que tenemos la imagen en ese objeto, hemos obtado por el método de estaganografia llamado **Método LSB** (Least Significant Bit) donde se reemplaza algunos de los bits menos significativos de un píxel de la imagen huésped con bits provenientes de la descodificacion en bits mediante ASCII extendido del texto a ocultar. La cantidad de bits a modificar en la imagen huésped depende de la imperceptibilidad y capacidad de ocultamiento deseados. A mayor cantidad de bits modificados, menor será la imperceptibilidad, pero mayor será la capacidad de ocultamiento.
+Convencionalmente, los esquemas basados en LSB son reversibles, es decir que la imagen recuperada es exactamente igual a la imagen secreta original.
+
+Luego la misión del algoritmo es ir cogiendo bit a bit del texto a ocultar e ir modificando el bit menos significativo de una componente de color.
 
 
 
