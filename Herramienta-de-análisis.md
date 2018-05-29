@@ -1,5 +1,6 @@
 Una de las dudas que nos surgía al implementar la esteganografia era si realmente un tercero sería capaz de coger la imagen donde hemos guardado la información y mirando pixel a pixel comparando con los pixeles que le rodean si resaltaría sobre los demás. Como hace los pixeles cambiados de la imagen siguiente.
 
+[[https://github.com/BorjaC/TMI_G01/raw/master/images/flor.png|alt=flower]]
 
 Como se puede apreciar los pixeles son detectados fácilmente de manera muy visual al ser comparados con sus vecinos. Esta es la idea que queríamos probar si analizando la imagen generada en el proceso de esteganografia un algoritmo sería capaz de sacar los pixeles editados.
 
