@@ -12,3 +12,14 @@ Secciones:
  * [Documento de concepto](https://github.com/BorjaC/TMI_G01/wiki/Documento-de-concepto)
  * [Bot de Telegram](https://github.com/BorjaC/TMI_G01/wiki/Bot-de-Telegram)
  * [Esteganografía](https://github.com/BorjaC/TMI_G01/wiki/Esteganograf%C3%ADa)
+
+
+Repositorios de este proyecto:
+
+ * Api:  https://github.com/BorjaC/TMI_G01
+
+ * Bot:  https://github.com/BorjaC/TMI_G01_Bot
+
+ * Herramienta de análisis:   https://github.com/BorjaC/TMI_G01_Analisis_de_imagen
+
+
