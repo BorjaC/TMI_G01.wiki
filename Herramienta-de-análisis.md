@@ -1,1 +1,1 @@
-s
+Una de las dudas que nos surgia al implementar la esteganigrafia era si realmente un tercero seria capaz de coger la imagen donde hemos guardado la informacion y mirando pixel a pixel comparando con los pixel que le rodean si reslataria sobre los demas. Como hace los pixeles cambiados de la imagen siguiente.
