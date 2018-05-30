@@ -33,8 +33,8 @@ Para recuperar la imagen y poder realizar acciones posteriormente sobre ella, de
 Dado que el formato de imagen tratado por Telegram es PhotoSize y que el proceso de esteganografía requiere el formato BufferedImage se requiere de una conversión, en nuestro caso se decidió realizar esta conversión en el proyecto del bot.
 
 Para realizar esta conversión se ha intentado realizarlo de varias maneras, entre las que se encuentran:
-# Una conversión directa de tipos.
-# Almacenar la imagen en local a partir de la ruta obtenida de la imagen para a continuación realizar esta conversión.
+* Una conversión directa de tipos.
+* Almacenar la imagen en local a partir de la ruta obtenida de la imagen para a continuación realizar esta conversión.
 
 Los procedimientos anteriores finalmente resultaron sin éxito, en el primer caso porque el formato PhotoSize no admite una conversión directa y en el segundo caso porque tampoco permitía el cambio de imagen al formato buscado.
 
