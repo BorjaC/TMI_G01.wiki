@@ -134,7 +134,7 @@ La API de inserción y extracción de texto en imágenes se diseñó con la limi
 
 En la integración con el bot nos encontramos con el problema de que Telegram implementa sus propios objetos de imágenes a los cuales aplica diferentes transformaciones, comprensión y descompresión. 
 
-Para evitar sortear dicho problema se planteó la solución de guardar la imagen en el formato correcto y volver a cargarla para posteriormente ocultar el texto en la imagen y realizar el proceso inverso, guardarla y cargarla como objeto de imagen de telegram, a la hora de enviar la imagen. De esta forma se sortearán las trabas que impone el uso del objeto de telegram.
+Para sortear dicho problema se planteó la solución de guardar la imagen en el formato correcto y volver a cargarla para posteriormente ocultar el texto en la imagen y realizar el proceso inverso, guardarla y cargarla como objeto de imagen de telegram, a la hora de enviar la imagen. De esta forma se sortearán las trabas que impone el uso del objeto de telegram.
 
 Al tratar de realizar el proceso de guardado, nos dimos cuenta que la la solución propuesta presentaba los problemas, primero, que había que diferenciar entre diferentes plataformas, ya que el cliente de telegram de escritorio recibe la imagen de una forma diferente a la que la recibe el cliente de móviles. Y segundo que al guardar la imagen siempre se guardaba con formato jpg.
 
