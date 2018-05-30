@@ -13,7 +13,7 @@ Secciones:
  * [Bot de Telegram](https://github.com/BorjaC/TMI_G01/wiki/Bot-de-Telegram)
  * [Esteganografía](https://github.com/BorjaC/TMI_G01/wiki/Esteganograf%C3%ADa)
  * [Herramienta de análisis](https://github.com/BorjaC/TMI_G01/wiki/Herramienta-de-an%C3%A1lisis)
-
+ * [Memoria](https://github.com/BorjaC/TMI_G01/wiki/memoria)
 
 
 
