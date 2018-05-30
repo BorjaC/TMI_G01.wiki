@@ -138,7 +138,7 @@ Para evitar sortear dicho problema se planteó la solución de guardar la imagen
 
 Al tratar de realizar el proceso de guardado, nos dimos cuenta que la la solución propuesta presentaba los problemas, primero, que había que diferenciar entre diferentes plataformas, ya que el cliente de telegram de escritorio recibe la imagen de una forma diferente a la que la recibe el cliente de móviles. Y segundo que al guardar la imagen siempre se guardaba con formato jpg.
 
-El formato jpg, supuso la limitación de la integración del bot. Por lo que la integración no ha sido posible de llevar a cabo.
+Existia el riesgo de que telegram manipulara los archivos enviados y modificara el formato. Por ello, la integración no ha sido posible de llevar a cabo.
 
 # Guía de usuario
 
@@ -158,11 +158,13 @@ O se usar mediante maven. Para ello los pasos a seguir son:
 
 # Conclusiones
 
-El tratamiento de las imágenes es muy complicado... (FALTA)
+El tratamiento de las imágenes digitales es muy complicado debido a la naturaleza de los formatos de imagen donde se suelen aplicar transformaciones a la imagen, como la compresión o la descompresión de la imagen.
+
+La integración con la API de telegram es costosa debido a los objetos propios que tienes... (FALTA)
 
 Los problemas encontrados durante la realización del proyecto han sido principalmente relacionados con la integración del bot de Telegram con el proyecto que realiza el proceso de esteganografía. Estos problemas vienen dados por la diferencia de formato de imagen entre la que utiliza Telegram, formato PhotoSize y la que utiliza el proceso de esteganografía.
 
-La integración con la API de telegram es costosa debido a los objetos propios que tienes... (FALTA)
+La esteganografía en imágenes digitales es campo con mucho recorrido que puede llegar a usarse como canal seguro para ocultar información y llegar a ser muy util.
 
 # Referencias
 
