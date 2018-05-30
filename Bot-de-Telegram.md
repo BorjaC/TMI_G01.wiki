@@ -1,4 +1,4 @@
-# Bot
+### Bot
 La creación del bot de telegram la realizamos en un proyecto Maven de Eclipse. Antes de comenzar con el desarrollo deberemos realizar lo siguiente:
 
 * Agregaremos al archivo pom.xml la siguiente dependencia:<br>
@@ -27,6 +27,18 @@ Aquí implementamos toda la funcionalidad relacionada con la comunicación entre
 La imagen recibida por el bot la recuperamos al detectar el evento update.getMessage().hasPhoto(). Esta imagen será del tipo List`<PhotoSize>`.
 
 Para recuperar la imagen y poder realizar acciones posteriormente sobre ella, deberemos recuperar el path de la imagen enviada al bot. Utilizaremos la función getFilePath(Photosize), donde deberemos hacer un tratamiento diferenciado para los casos en los que en la propia imagen venga incluido el path (será el caso de los envíos realizados desde la aplicación de escritorio de Telegram en Windows), o en otros casos, donde deberemos obtener la ruta de la imagen a partir del objeto File al recuperar el id del archivo de la imagen (estos casos se dan en los envíos desde la app con iOS y Android, o con la aplicación de escritorio en sistemas no Windows, como Mac o Linux).
+
+### Conversión formato imagen Telegram --> Esteganografía
+
+Dado que el formato de imagen tratado por Telegram es PhotoSize y que el proceso de esteganografía requiere el formato BufferedImage se requiere de una conversión, en nuestro caso se decidió realizar esta conversión en el proyecto del bot.
+
+Para realizar esta conversión se ha intentado realizarlo de varias maneras, entre las que se encuentran:
+# Una conversión directa de tipos.
+# Almacenar la imagen en local a partir de la ruta obtenida de la imagen para a continuación realizar esta conversión.
+
+Los procedimientos anteriores finalmente resultaron sin éxito, en el primer caso porque el formato PhotoSize no admite una conversión directa y en el segundo caso porque tampoco permitía el cambio de imagen al formato buscado.
+
+
 
 
 
